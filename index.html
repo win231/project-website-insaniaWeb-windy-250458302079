@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Insania</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    body {
+      font-family: "Roboto Slab", serif;
+    }
+  </style>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="sticky top-0 z-50 bg-white/90 backdrop:blur border-b border-slate-300"
+      aria-label="primary"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 px-10">
+          <!-- logo -->
+          <a
+            href="#"
+            class="flex items-center tracking-wider font-bold w-36 h-28"
+          >
+            <img src="insania-logo-removebg.png" alt="logo" />
+          </a>
+
+          <!-- menu -->
+          <div id="main-menu" class="hidden md:flex md:items-center md:gap-2">
+            <div
+              class="flex flex-col md:flex-row md:items-center md:gap-2 text-right md:text-left"
+            >
+              <a
+                href="#home"
+                class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Home</a
+              >
+              <a
+                href="#about"
+                class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >About Us</a
+              >
+              <a
+                href="#partner"
+                class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Partner</a
+              >
+              <a
+                href="#service"
+                class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Service</a
+              >
+              <a href="#" class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Galeri</a
+              >
+              <a href="#" class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Info</a
+              >
+              <a href="#" class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Karir</a
+              >
+              <a href="#" class="px-3 py-2 text-black hover:shadow-md font-bold"
+                >Kontak</a
+              >
+              <div class="px-20">
+                <a
+                  href="logIn-page.html"
+                  class="bg-emerald-600 hover:bg-emerald-300 rounded-xl px-4 py-2 font-bold text-white"
+                  >Masuk/Daftar</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- home -->
+    <section
+      id="home"
+      class="mx-auto md:flex bg-emerald-400 h-screen text-white items-center md:justify-between"
+    >
+      <div class="pl-20 md:w-3/6 mb-5">
+        <h1 class="text-5xl font-bold mb-8">
+          Selamat Datang <br />di Insania Sinergia
+        </h1>
+        <p class="text-xl mb-6">
+          Penyedia Jasa Konsultasi dan rekomendasi terbaik <br />
+          terkait rencana bisnis maupun permasalahan bisnis <br />
+          yang tengah dihadapi.
+        </p>
+        <button
+          class="bg-white text-emerald-500 hover:shadow-md rounded-xl px-4 py-2 font-bold mt-6"
+        >
+          Segera Atur Jadwal Konsultasi Anda
+        </button>
+      </div>
+      <img class="md:w-1/2" src="presentasi.png" alt="presentasi" />
+    </section>
+
+    <!-- about us -->
+    <section
+      id="about"
+      class="mx-auto md:flex bg-white h-screen text-black items-center md:justify-between ml-20"
+    >
+      <div class="mr-10 flex justify-between">
+        <div class="md:w-1/2 ml-20">
+          <img src="Group 10.png" />
+        </div>
+        <div class="md:w-1/2 text-right">
+          <h1 class="text-2xl font-bold">Tentang Kami</h1>
+          <p>
+            Jasa kami mencakup bantuan <br />
+            nasihat bisnis, bimbingan dan <br />
+            operasional berbagai fungsi <br />
+            manajemen bisnis, konsultasi <br />
+            manajemen olah agronomist dan <br />
+            agricultural economis pada <br />
+            bidang pertanian...
+          </p>
+          <button
+            class="bg-emerald-500 text-white hover:shadow-md rounded-xl px-4 py-2 font-bold mt-6"
+          >
+            Tampilkan Lebih Banyak
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- partner -->
+    <section id="partner" class="h-screen">
+      <h1 class="text-4xl text-center font-bold">Mengapa Harus Kami?</h1>
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 py-6 px-4 m-2"
+        >
+          <img
+            src="Group 11.png"
+            class="mx-auto w-32 h-20 object-contain mb-4"
+          />
+          <h6 class="font-bold pt-4">Pandangan Objektif</h6>
+          <p class="pt-4">
+            Konsultan bisnis dapat memberi pandangan pihak ketiga tentang bisnis
+            yang dijalankan. Dengan melakukan evaluasi operasi yang jujur, akan
+            diberikan pandangan objektif yang dapat membantu dengan perencanaan
+            di masa depan.
+          </p>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 py-6 px-4 m-2"
+        >
+          <img
+            src="Group 12.svg"
+            class="mx-auto w-32 h-20 object-contain mb-4"
+          />
+          <h6 class="font-bold pt-4">Branding Layanan</h6>
+          <p class="pt-4">
+            Kami memberikan banyak informasi tentang bagaimana memasarkan produk
+            dan bagaimana menggunakan branding untuk mendapatkan pemasaran
+            produk. Branding layanan dan produk adalah bagian penting dalam
+            mempromosikan bisnis.
+          </p>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 py-6 px-4 m-2"
+        >
+          <img
+            src="Group 13.svg"
+            class="mx-auto w-32 h-20 object-contain mb-4"
+          />
+          <h6 class="font-bold pt-4">Menghemat Uang dan Waktu</h6>
+          <p class="pt-4">
+            Mengandalkan teknik trial and error untuk bergerak maju. Namun ini
+            bisa menjadi cara belajar yang mahal, terutama jika telah melakukan
+            kesalahan yang mengakibatkan kerugian dana besar. kami dapat
+            membantu merencanakan, membuat keputusan, dan mengembangkan bisnis
+            secara strategis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- service -->
+    <section id="service" class="h-screen mt-20">
+      <h1 class="text-4xl text-center font-bold">Pelayanan Kami</h1>
+
+      <!-- Grid 1 -->
+      <div class="grid md:grid-cols-4 gap-6 mt-10 px-6">
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="0c2b4be93b3361cefe0e290900fb4ec19dc3a368.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">E-Faktur Jasa</h6>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="5768a22b2de1463b9ef61d46f0240e015a49006b.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">Pendaftaran PT</h6>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="920991ef44ede93b9fada29479094e73b6598280.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">Jasa Pembukuan</h6>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="0c2b4be93b3361cefe0e290900fb4ec19dc3a368.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">E-Faktur Jasa</h6>
+        </div>
+      </div>
+
+      <!-- Grid 2 -->
+      <div class="grid md:grid-cols-4 gap-6 mt-10 px-6">
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="920991ef44ede93b9fada29479094e73b6598280.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">Jasa Pembukuan</h6>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="63d707c9661dbce53f0d0fba15aaeefa96647d8c.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">Penutupan PT</h6>
+        </div>
+        <div
+          class="shadow-xl rounded-2xl text-center border-2 border-emerald-500 p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <img
+            src="0c2b4be93b3361cefe0e290900fb4ec19dc3a368.png"
+            class="w-28 h-28 object-contain mb-4"
+          />
+          <h6 class="font-bold text-lg">E-Faktur Jasa</h6>
+        </div>
+        <div
+          class="rounded-2xl text-center p-6 flex flex-col items-center justify-center aspect-square"
+        >
+          <h6 class="font-bold text-lg mb-6">Selengkapnya</h6>
+          <button
+            class="bg-emerald-500 w-16 h-16 flex items-center justify-center rounded-full text-white text-2xl hover:shadow-lg"
+          >
+            ➜
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-500 text-white py-10 mt-20">
+      <div
+        class="container mx-auto px-6 grid md:grid-cols-4 sm:grid-cols-2 gap-10"
+      >
+        <!-- Logo & Kontak -->
+        <div>
+          <img
+            src="insania-logo-removebg-crop1.png"
+            alt="Insania Sinergia"
+            class="mb-4 w-36"
+          />
+          <p class="mb-2">🏠︎ Jl. Perintis Kemerdekaan No.59, Kota Makassar</p>
+          <p class="mb-2">☏ +6281-2345-6782</p>
+          <p class="mb-2">✉ insaniasinergia@gmail.com</p>
+        </div>
+
+        <!-- Layanan -->
+        <div>
+          <h4 class="font-bold mb-4">Layanan Insania Sinergia</h4>
+          <ul class="space-y-2 text-sm">
+            <li>Jasa Pembukuan</li>
+            <li>Jasa Pendampingan</li>
+            <li>Konsultasi Pajak</li>
+            <li>Pembuatan dan Perubahan akta</li>
+            <li>Kuasa hukum pengadilan pajak</li>
+          </ul>
+        </div>
+
+        <!-- Sumber Data -->
+        <div>
+          <h4 class="font-bold mb-4">Sumber Data</h4>
+          <ul class="space-y-2 text-sm">
+            <li>FAQ</li>
+            <li>Studi Kasus</li>
+          </ul>
+        </div>
+
+        <!-- Company -->
+        <div>
+          <h4 class="font-bold mb-4">Company</h4>
+          <ul class="space-y-2 text-sm">
+            <li>About</li>
+            <li>Contact</li>
+            <li>Careers</li>
+            <li>Youtube</li>
+            <li>Instagram</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
